@@ -12,20 +12,20 @@ Ho ten: HuynhGiaBao   MSSV: 77482503640
 
 ## Buoc 3 - Chay flow
 
-- Ten thu muc run:
-- Thoi gian chay (phut):
-- Flow ket thuc voi dong nao:
+- Ten thu muc run: RUN_2026-12-19_08-48-06
+- Thoi gian chay (phut): 1.33
+- Flow ket thuc voi dong nao: Flow complete.
 
 ## Buoc 4 - Tong hop va timing (CLOCK_PERIOD = 20 ns)
 
 | Chi so | Gia tri |
 |---|---|
-| So cell (instance count) | |
-| Dien tich cell (um^2) | |
-| Dien tich die (um^2) | |
-| Setup worst slack (ns) | |
-| Hold worst slack (ns) | |
-| So vi pham setup / hold | |
+| So cell (instance count) |735 |
+| Dien tich cell (um^2) |5793.06 µm² |
+| Dien tich die (um^2) |14202.6 µm² |
+| Setup worst slack (ns) |13.283 ns |
+| Hold worst slack (ns) |0.1033 ns |
+| So vi pham setup / hold |0/0 |
 
 Thu chu ky ngan (CLOCK_PERIOD = .... ns):
 
@@ -35,16 +35,20 @@ Thu chu ky ngan (CLOCK_PERIOD = .... ns):
 | So vi pham setup | |
 | Goc PVT xau nhat (setup) | |
 
-- Tan so toi da uoc luong (MHz):
+- Tan so toi da uoc luong (MHz):148.88 MHz
 
 ## Buoc 5 - Layout
 
-- Kich thuoc die (um x um):
-- Mo ta ngan: cell dat o dau, duong nguon, cay clock:
+- Kich thuoc die (um x um): 113.935 x 124.655
+- Mo ta ngan: Cac standard cell duoc xep thanh hang ngang.
+  Day kim loai chay theo chieu ngang va doc, ket noi qua cac via.
+  Khi phong to trong KLayout co the thay cac cell nhu or2, xnor2,
+  fill va decap. Luoi nguon va cay clock chua duoc tach rieng
+  de quan sat trong anh nay.
 
 ## Buoc 6 - DRC va LVS
 
-- So loi DRC Magic:
-- So loi DRC KLayout:
-- Dong ket luan cua Netgen LVS:
-- So vi pham antenna:
+- So loi DRC Magic: 0
+- So loi DRC KLayout: 0
+- Dong ket luan cua Netgen LVS: Circuits match uniquely.
+- So vi pham antenna: 0
