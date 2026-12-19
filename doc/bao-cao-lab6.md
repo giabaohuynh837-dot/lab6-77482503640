@@ -1,14 +1,14 @@
 # Bao cao Lab 6 - mul16 tu RTL den GDSII
 
-Ho ten: ...................  MSSV: ..........
+Ho ten: HuynhGiaBao   MSSV: 77482503640
 
 ## Buoc 1 - Tong hop nhanh bang Yosys
 
-- Thong bao loi/canh bao cua Yosys truoc khi sua:
-- Dong RTL sai va cach sua:
-- Vi sao smoke test va tb_mul16 van PASS voi ban loi:
-- Sau khi sua - tong so cell (Number of cells):
-- Sau khi sua - so flip-flop ($_DFF_...) / so latch ($_DLATCH_...):
+- Thong bao loi/canh bao cua Yosys truoc khi sua: Latch inferred for signal `mul16.tong`.
+- Dong RTL sai va cach sua: Trong always_comb, tong chi duoc gan khi mplier[0] = 1. Bo dieu kien de tong luon bang acc + mcand.
+- Vi sao smoke test va tb_mul16 van PASS voi ban loi: tong chi duoc su dung khi mplier[0] = 1, luc do tong da duoc gan dung.
+- Sau khi sua - tong so cell (Number of cells): 364
+- Sau khi sua - so flip-flop / so latch: 87 / 0
 
 ## Buoc 3 - Chay flow
 
