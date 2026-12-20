@@ -36,7 +36,9 @@ Thu chu ky ngan (CLOCK_PERIOD = 3  ns):
 | Goc PVT xau nhat (setup) |max_ss_100C_1v60 |
 
 - Tan so toi da uoc luong (MHz):148.88 MHz
-
+- Khi giam clock tu 20 ns xuong 3 ns, so cell tang tu 735 len 840,
+  dien tich cell tang tu 5793.06 len 7100.56 um^2. Setup slack am
+  cho thay thiet ke chua dat timing 3 ns.
 ## Buoc 5 - Layout
 
 - Kich thuoc die (um x um): 113.935 x 124.655
