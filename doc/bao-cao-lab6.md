@@ -27,13 +27,13 @@ Ho ten: HuynhGiaBao   MSSV: 77482503640
 | Hold worst slack (ns) |0.1033 ns |
 | So vi pham setup / hold |0/0 |
 
-Thu chu ky ngan (CLOCK_PERIOD = .... ns):
+Thu chu ky ngan (CLOCK_PERIOD = 3  ns):
 
 | Chi so | Gia tri |
 |---|---|
-| Setup worst slack (ns) | |
-| So vi pham setup | |
-| Goc PVT xau nhat (setup) | |
+| Setup worst slack (ns) |−2.7164 ns |
+| So vi pham setup |256 |
+| Goc PVT xau nhat (setup) |max_ss_100C_1v60 |
 
 - Tan so toi da uoc luong (MHz):148.88 MHz
 
